@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "407682428625",
+    "project_id": "taaleem-40fa6",
+    "storage_bucket": "taaleem-40fa6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:407682428625:android:cbfd2f229474ebb17a9ff0",
+        "android_client_info": {
+          "package_name": "com.example.loginpageforproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1Z33GVOoUvpHfnLwMTMPmz1I4_xR7KKo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

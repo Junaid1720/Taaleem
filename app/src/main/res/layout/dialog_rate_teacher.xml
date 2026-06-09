@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Rate Your Session"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="@color/on_background"/>
+
+    <TextView
+        android:id="@+id/rate_tutor_name"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Tutor: Alex Johnson"
+        android:layout_marginTop="4dp"
+        android:textColor="@color/on_surface_variant"/>
+
+    <RatingBar
+        android:id="@+id/input_rating_bar"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginTop="24dp"
+        android:numStars="5"
+        android:stepSize="1.0"/>
+
+    <com.google.android.material.textfield.TextInputLayout
+        style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Write a review (optional)"
+        android:layout_marginTop="24dp">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/input_review_text"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minLines="3"
+            android:gravity="top"
+            android:inputType="textMultiLine"/>
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <Button
+        android:id="@+id/btn_submit_rating"
+        style="@style/Widget.App.Button"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Submit Review"
+        android:layout_marginTop="32dp"
+        android:textAllCaps="false"/>
+
+    <Button
+        android:id="@+id/btn_cancel_rating"
+        style="@style/Widget.Material3.Button.TextButton"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cancel"
+        android:layout_marginTop="8dp"
+        android:textAllCaps="false"/>
+
+</LinearLayout>

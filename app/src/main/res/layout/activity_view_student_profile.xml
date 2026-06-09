@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background">
+
+    <LinearLayout
+        android:id="@+id/header_layout"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:padding="8dp">
+
+        <ImageButton
+            android:id="@+id/btn_back"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:src="@android:drawable/ic_menu_revert"
+            app:tint="@color/primary"
+            android:contentDescription="Back" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:text="My Profile"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/on_background"/>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/header_layout"
+        android:layout_above="@+id/bottom_navigation"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical">
+
+                <ImageView
+                    android:id="@+id/view_profile_image"
+                    android:layout_width="80dp"
+                    android:layout_height="80dp"
+                    android:src="@drawable/ic_profile"
+                    app:tint="@color/primary"
+                    android:background="@color/primary_container"
+                    android:padding="16dp"
+                    android:scaleType="centerInside"
+                    app:shapeAppearanceOverlay="@style/ShapeAppearance.Material3.Corner.Full"
+                    android:contentDescription="Profile Image"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:layout_marginStart="20dp">
+
+                    <TextView
+                        android:id="@+id/view_profile_name"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Student Name"
+                        android:textSize="22sp"
+                        android:textStyle="bold"
+                        android:textColor="@color/on_surface"/>
+
+                    <TextView
+                        android:id="@+id/view_profile_email"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="email@example.com"
+                        android:textSize="14sp"
+                        android:textColor="@color/on_surface_variant"
+                        android:layout_marginTop="4dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Level of Study -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Level of Study"
+                android:textStyle="bold"
+                android:layout_marginTop="32dp"
+                android:textColor="@color/on_background"/>
+
+            <TextView
+                android:id="@+id/view_profile_grade"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Grade 10-12"
+                android:layout_marginTop="8dp"
+                android:textSize="16sp"
+                android:textColor="@color/on_surface_variant"/>
+
+            <!-- Academic Performance Section -->
+            <LinearLayout
+                android:id="@+id/view_academic_section"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:visibility="gone">
+
+                <TextView
+                    android:id="@+id/view_performance_label"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Academic Performance"
+                    android:textStyle="bold"
+                    android:layout_marginTop="32dp"
+                    android:textColor="@color/on_background"/>
+
+                <TextView
+                    android:id="@+id/view_performance_value"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="3.8 CGPA"
+                    android:layout_marginTop="8dp"
+                    android:textSize="16sp"
+                    android:textColor="@color/on_surface_variant"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Current Subjects"
+                    android:textStyle="bold"
+                    android:layout_marginTop="32dp"
+                    android:textColor="@color/on_background"/>
+
+                <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/view_academic_subjects_chip_group"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="12dp"
+                    app:chipSpacingVertical="8dp">
+                </com.google.android.material.chip.ChipGroup>
+            </LinearLayout>
+
+            <!-- Subjects of Interest -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Subjects of Interest"
+                android:textStyle="bold"
+                android:layout_marginTop="32dp"
+                android:textColor="@color/on_background"/>
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/view_subjects_chip_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:chipSpacingVertical="8dp">
+                <!-- Chips will be added programmatically -->
+            </com.google.android.material.chip.ChipGroup>
+
+            <!-- Preferred Study Mode -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Preferred Study Mode"
+                android:textStyle="bold"
+                android:layout_marginTop="32dp"
+                android:textColor="@color/on_background"/>
+
+            <TextView
+                android:id="@+id/view_profile_mode"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Online"
+                android:layout_marginTop="8dp"
+                android:textSize="16sp"
+                android:textColor="@color/on_surface_variant"/>
+
+            <!-- Assistance Frequency -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Assistance Frequency"
+                android:textStyle="bold"
+                android:layout_marginTop="32dp"
+                android:textColor="@color/on_background"/>
+
+            <TextView
+                android:id="@+id/view_profile_frequency"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Sometimes"
+                android:layout_marginTop="8dp"
+                android:textSize="16sp"
+                android:textColor="@color/on_surface_variant"/>
+
+            <!-- Support Types -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Support Types Needed"
+                android:textStyle="bold"
+                android:layout_marginTop="32dp"
+                android:textColor="@color/on_background"/>
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/view_support_chip_group"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:chipSpacingVertical="8dp">
+                <!-- Chips will be added programmatically -->
+            </com.google.android.material.chip.ChipGroup>
+
+            <Button
+                android:id="@+id/edit_profile_button"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="56dp"
+                android:text="Edit Profile"
+                android:layout_marginTop="48dp"
+                android:textAllCaps="false"
+                app:cornerRadius="12dp"/>
+
+            <Button
+                android:id="@+id/logout_button"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Logout"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="32dp"
+                android:textColor="@color/error"
+                android:textAllCaps="false"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.bottomnavigation.BottomNavigationView
+        android:id="@+id/bottom_navigation"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:background="@color/surface"
+        app:elevation="8dp"
+        app:menu="@menu/bottom_nav_menu"
+        app:labelVisibilityMode="labeled"
+        app:itemIconTint="@color/primary"
+        app:itemTextColor="@color/primary"/>
+
+</RelativeLayout>
